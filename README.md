@@ -1,3 +1,5 @@
+> Imported copy of [huggingface/hf-mcp-server](https://github.com/huggingface/hf-mcp-server) by huggingface, kept for reference.
+
 # Hugging Face Official MCP Server 
 
 <img src='https://github.com/evalstate/hf-mcp-server/blob/main/hf-logo.svg' width='100'>
